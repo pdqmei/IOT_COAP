@@ -1,0 +1,347 @@
+0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.2-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct 25 2025 13:18:32[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1edfch (126460) map[0m
+[0;32mI (132) esp_image: segment 1: paddr=0002ee24 vaddr=3ff80000 size=0001ch (    28) load[0m
+[0;32mI (132) esp_image: segment 2: paddr=0002ee48 vaddr=3ffb0000 size=011d0h (  4560) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=aeeech (716524) map[0m
+[0;32mI (388) esp_image: segment 4: paddr=000def14 vaddr=3ffb11d0 size=03168h ( 12648) load[0m
+[0;32mI (393) esp_image: segment 5: paddr=000e2084 vaddr=40080000 size=19020h (102432) load[0m
+[0;32mI (445) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (445) boot: Disabling RNG early entropy source...[0m
+[0;32mI (455) cpu_start: Multicore app[0m
+[0;32mI (464) cpu_start: Pro cpu start user code[0m
+[0;32mI (464) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (464) app_init: Application information:[0m
+[0;32mI (464) app_init: Project name:     esp32_datalogger[0m
+[0;32mI (469) app_init: App version:      5175e0b-dirty[0m
+[0;32mI (473) app_init: Compile time:     Oct 25 2025 13:18:24[0m
+[0;32mI (478) app_init: ELF file SHA256:  90eef590e...[0m
+[0;32mI (482) app_init: ESP-IDF:          v5.4.2-dirty[0m
+[0;32mI (487) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (495) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (499) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (505) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (510) heap_init: At 3FFBB6B0 len 00024950 (146 KiB): DRAM[0m
+[0;32mI (515) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (520) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (526) heap_init: At 40099020 len 00006FE0 (27 KiB): IRAM[0m
+[0;32mI (533) spi_flash: detected chip: generic[0m
+[0;32mI (535) spi_flash: flash io: dio[0m
+[0;33mW (538) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (550) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (561) main_task: Started on CPU0[0m
+[0;32mI (571) main_task: Calling app_main()[0m
+[0;32mI (571) MAIN: ========================================[0m
+[0;32mI (571) MAIN:   ESP32 DATALOGGER STARTING...[0m
+[0;32mI (571) MAIN: ========================================[0m
+[0;32mI (601) MAIN: [1/6] WiFi...[0m
+[0;32mI (611) wifi:wifi driver task: 3ffc3708, prio:23, stack:6656, core=0[0m
+[0;32mI (621) wifi:wifi firmware version: bea31f3[0m
+[0;32mI (621) wifi:wifi certification version: v7.0[0m
+[0;32mI (621) wifi:config NVS flash: enabled[0m
+[0;32mI (621) wifi:config nano formatting: disabled[0m
+[0;32mI (631) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (631) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (631) wifi:Init management short buffer num: 32[0m
+[0;32mI (641) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (641) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (651) wifi:Init static rx buffer num: 10[0m
+[0;32mI (651) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (661) wifi_init: rx ba win: 6[0m
+[0;32mI (661) wifi_init: accept mbox: 6[0m
+[0;32mI (661) wifi_init: tcpip mbox: 32[0m
+[0;32mI (661) wifi_init: udp mbox: 6[0m
+[0;32mI (671) wifi_init: tcp mbox: 6[0m
+[0;32mI (671) wifi_init: tcp tx win: 5760[0m
+[0;32mI (671) wifi_init: tcp rx win: 5760[0m
+[0;32mI (671) wifi_init: tcp mss: 1440[0m
+[0;32mI (681) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (681) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (691) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (731) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07[0m
+[0;32mI (811) wifi:mode : sta (78:1c:3c:b8:f0:a0)[0m
+[0;32mI (811) wifi:enable tsf[0m
+[0;32mI (811) WIFI: Connecting to Wi-MESH-HCMUTE...[0m
+[0;32mI (3231) WIFI: Retry 1/5[0m
+[0;32mI (5651) WIFI: Retry 2/5[0m
+[0;32mI (8061) WIFI: Retry 3/5[0m
+[0;32mI (10481) WIFI: Retry 4/5[0m
+[0;32mI (12891) WIFI: Retry 5/5[0m
+[0;32mI (15301) MAIN: [2/6] I2C...[0m
+[0;32mI (15311) I2C: I2C initialized (SDA:21, SCL:22)[0m
+[0;32mI (15311) MAIN: [3/6] LCD...[0m
+[0;32mI (15311) LCD: Scanning I2C bus...[0m
+[0;32mI (15311) LCD: LCD found at 0x27[0m
+[0;32mI (15311) LCD: Initializing LCD...[0m
+[0;32mI (15361) LCD: LCD initialized successfully![0m
+[0;32mI (17401) MAIN: [4/6] Relay...[0m
+[0;32mI (17401) RELAY: Initializing relay on GPIO23[0m
+[0;32mI (17401) gpio: GPIO[23]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (17401) RELAY: Relay OFF - Fan STOPPED[0m
+[0;32mI (17401) RELAY: Relay initialized successfully[0m
+[0;32mI (17411) RELAY: Temperature threshold: 32.0°C[0m
+[0;32mI (17411) MAIN: [5/6] CoAP...[0m
+[0;32mI (17411) COAP: CoAP initialized[0m
+[0;32mI (17421) MAIN: [6/6] Ready![0m
+[0;32mI (17421) MAIN: ========================================[0m
+
+[0;32mI (17931) MAIN: >>> Testing relay manually...[0m
+[0;32mI (17931) MAIN: [0m
+========== Loop #1 ==========
+[0;32mI (17951) SHT31: 🌡️ 29.2°C  💧 73.1%[0m
+[0;32mI (17951) MAIN: Temp: 29.2°C | Hum: 73.1%[0m
+[0;32mI (17981) LCD:    Display: 29.2C | 73.1%[0m
+[0;33mW (17981) MAIN: WiFi disconnected[0m
+[0;32mI (17981) MAIN: Next in 5s[0m
+[0;32mI (17981) MAIN: ==================================[0m
+
+[0;32mI (22981) MAIN: [0m
+========== Loop #2 ==========
+[0;32mI (23001) SHT31: 🌡️ 29.1°C  💧 73.6%[0m
+[0;32mI (23001) MAIN: Temp: 29.1°C | Hum: 73.6%[0m
+[0;32mI (23031) LCD:    Display: 29.1C | 73.6%[0m
+[0;33mW (23031) MAIN: WiFi disconnected[0m
+[0;32mI (23031) MAIN: Next in 5s[0m
+[0;32mI (23031) MAIN: ==================================[0m
+
+[0;32mI (28031) MAIN: [0m
+========== Loop #3 ==========
+[0;32mI (28051) SHT31: 🌡️ 29.0°C  💧 74.0%[0m
+[0;32mI (28051) MAIN: Temp: 29.0°C | Hum: 74.0%[0m
+[0;32mI (28081) LCD:    Display: 29.0C | 74.0%[0m
+[0;33mW (28081) MAIN: WiFi disconnected[0m
+[0;32mI (28081) MAIN: Next in 5s[0m
+[0;32mI (28081) MAIN: ==================================[0m
+
+[0;32mI (33081) MAIN: [0m
+========== Loop #4 ==========
+[0;32mI (33101) SHT31: 🌡️ 28.9°C  💧 74.2%[0m
+[0;32mI (33101) MAIN: Temp: 28.9°C | Hum: 74.2%[0m
+[0;32mI (33131) LCD:    Display: 28.9C | 74.2%[0m
+[0;33mW (33131) MAIN: WiFi disconnected[0m
+[0;32mI (33131) MAIN: Next in 5s[0m
+[0;32mI (33131) MAIN: ==================================[0m
+
+[0;32mI (38131) MAIN: [0m
+========== Loop #5 ==========
+[0;32mI (38151) SHT31: 🌡️ 28.8°C  💧 74.1%[0m
+[0;32mI (38151) MAIN: Temp: 28.8°C | Hum: 74.1%[0m
+[0;32mI (38181) LCD:    Display: 28.8C | 74.1%[0m
+[0;33mW (38181) MAIN: WiFi disconnected[0m
+[0;32mI (38181) MAIN: Next in 5s[0m
+[0;32mI (38181) MAIN: ==================================[0m
+
+[0;32mI (43181) MAIN: [0m
+========== Loop #6 ==========
+[0;32mI (43201) SHT31: 🌡️ 28.7°C  💧 73.8%[0m
+[0;32mI (43201) MAIN: Temp: 28.7°C | Hum: 73.8%[0m
+[0;32mI (43231) LCD:    Display: 28.7C | 73.8%[0m
+[0;33mW (43231) MAIN: WiFi disconnected[0m
+[0;32mI (43231) MAIN: Next in 5s[0m
+[0;32mI (43231) MAIN: ==================================[0m
+
+[0;32mI (48231) MAIN: [0m
+========== Loop #7 ==========
+[0;32mI (48251) SHT31: 🌡️ 28.6°C  💧 74.1%[0m
+[0;32mI (48251) MAIN: Temp: 28.6°C | Hum: 74.1%[0m
+[0;32mI (48281) LCD:    Display: 28.6C | 74.1%[0m
+[0;33mW (48281) MAIN: WiFi disconnected[0m
+[0;32mI (48281) MAIN: Next in 5s[0m
+[0;32mI (48281) MAIN: ==================================[0m
+
+[0;32mI (53281) MAIN: [0m
+========== Loop #8 ==========
+[0;32mI (53301) SHT31: 🌡️ 28.6°C  💧 74.7%[0m
+[0;32mI (53301) MAIN: Temp: 28.6°C | Hum: 74.7%[0m
+[0;32mI (53331) LCD:    Display: 28.6C | 74.7%[0m
+[0;33mW (53331) MAIN: WiFi disconnected[0m
+[0;32mI (53331) MAIN: Next in 5s[0m
+[0;32mI (53331) MAIN: ==================================[0m
+
+[0;32mI (58331) MAIN: [0m
+========== Loop #9 ==========
+[0;32mI (58351) SHT31: 🌡️ 28.5°C  💧 75.2%[0m
+[0;32mI (58351) MAIN: Temp: 28.5°C | Hum: 75.2%[0m
+[0;32mI (58381) LCD:    Display: 28.5C | 75.2%[0m
+[0;33mW (58381) MAIN: WiFi disconnected[0m
+[0;32mI (58381) MAIN: Next in 5s[0m
+[0;32mI (58381) MAIN: ==================================[0m
+
+[0;32mI (63381) MAIN: [0m
+========== Loop #10 ==========
+[0;32mI (63401) SHT31: 🌡️ 28.5°C  💧 75.5%[0m
+[0;32mI (63401) MAIN: Temp: 28.5°C | Hum: 75.5%[0m
+[0;32mI (63431) LCD:    Display: 28.5C | 75.5%[0m
+[0;33mW (63431) MAIN: WiFi disconnected[0m
+[0;32mI (63431) MAIN: Next in 5s[0m
+[0;32mI (63431) MAIN: ==================================[0m
+
+[0;32mI (68431) MAIN: [0m
+========== Loop #11 ==========
+[0;32mI (68451) SHT31: 🌡️ 28.5°C  💧 75.3%[0m
+[0;32mI (68451) MAIN: Temp: 28.5°C | Hum: 75.3%[0m
+[0;32mI (68481) LCD:    Display: 28.5C | 75.3%[0m
+[0;33mW (68481) MAIN: WiFi disconnected[0m
+[0;32mI (68481) MAIN: Next in 5s[0m
+[0;32mI (68481) MAIN: ==================================[0m
+
+[0;32mI (73481) MAIN: [0m
+========== Loop #12 ==========
+[0;32mI (73501) SHT31: 🌡️ 28.5°C  💧 75.1%[0m
+[0;32mI (73501) MAIN: Temp: 28.5°C | Hum: 75.1%[0m
+[0;32mI (73531) LCD:    Display: 28.5C | 75.1%[0m
+[0;33mW (73531) MAIN: WiFi disconnected[0m
+[0;32mI (73531) MAIN: Next in 5s[0m
+[0;32mI (73531) MAIN: ==================================[0m
+
+[0;32mI (78531) MAIN: [0m
+========== Loop #13 ==========
+[0;32mI (78551) SHT31: 🌡️ 28.4°C  💧 75.0%[0m
+[0;32mI (78551) MAIN: Temp: 28.4°C | Hum: 75.0%[0m
+[0;32mI (78581) LCD:    Display: 28.4C | 75.0%[0m
+[0;33mW (78581) MAIN: WiFi disconnected[0m
+[0;32mI (78581) MAIN: Next in 5s[0m
+[0;32mI (78581) MAIN: ==================================[0m
+
+[0;32mI (83581) MAIN: [0m
+========== Loop #14 ==========
+[0;32mI (83601) SHT31: 🌡️ 28.4°C  💧 75.3%[0m
+[0;32mI (83601) MAIN: Temp: 28.4°C | Hum: 75.3%[0m
+[0;32mI (83631) LCD:    Display: 28.4C | 75.3%[0m
+[0;33mW (83631) MAIN: WiFi disconnected[0m
+[0;32mI (83631) MAIN: Next in 5s[0m
+[0;32mI (83631) MAIN: ==================================[0m
+
+[0;32mI (88631) MAIN: [0m
+========== Loop #15 ==========
+[0;32mI (88651) SHT31: 🌡️ 28.3°C  💧 75.5%[0m
+[0;32mI (88651) MAIN: Temp: 28.3°C | Hum: 75.5%[0m
+[0;32mI (88681) LCD:    Display: 28.3C | 75.5%[0m
+[0;33mW (88681) MAIN: WiFi disconnected[0m
+[0;32mI (88681) MAIN: Next in 5s[0m
+[0;32mI (88681) MAIN: ==================================[0m
+
+[0;32mI (93681) MAIN: [0m
+========== Loop #16 ==========
+[0;32mI (93701) SHT31: 🌡️ 28.3°C  💧 75.5%[0m
+[0;32mI (93701) MAIN: Temp: 28.3°C | Hum: 75.5%[0m
+[0;32mI (93731) LCD:    Display: 28.3C | 75.5%[0m
+[0;33mW (93731) MAIN: WiFi disconnected[0m
+[0;32mI (93731) MAIN: Next in 5s[0m
+[0;32mI (93731) MAIN: ==================================[0m
+
+[0;32mI (98731) MAIN: [0m
+========== Loop #17 ==========
+[0;32mI (98751) SHT31: 🌡️ 28.2°C  💧 75.3%[0m
+[0;32mI (98751) MAIN: Temp: 28.2°C | Hum: 75.3%[0m
+[0;32mI (98781) LCD:    Display: 28.2C | 75.3%[0m
+[0;33mW (98781) MAIN: WiFi disconnected[0m
+[0;32mI (98781) MAIN: Next in 5s[0m
+[0;32mI (98781) MAIN: ==================================[0m
+
+[0;32mI (103781) MAIN: [0m
+========== Loop #18 ==========
+[0;32mI (103801) SHT31: 🌡️ 28.1°C  💧 75.2%[0m
+[0;32mI (103801) MAIN: Temp: 28.1°C | Hum: 75.2%[0m
+[0;32mI (103831) LCD:    Display: 28.1C | 75.2%[0m
+[0;33mW (103831) MAIN: WiFi disconnected[0m
+[0;32mI (103831) MAIN: Next in 5s[0m
+[0;32mI (103831) MAIN: ==================================[0m
+
+[0;32mI (108831) MAIN: [0m
+========== Loop #19 ==========
+[0;32mI (108851) SHT31: 🌡️ 28.1°C  💧 75.5%[0m
+[0;32mI (108851) MAIN: Temp: 28.1°C | Hum: 75.5%[0m
+[0;32mI (108881) LCD:    Display: 28.1C | 75.5%[0m
+[0;33mW (108881) MAIN: WiFi disconnected[0m
+[0;32mI (108881) MAIN: Next in 5s[0m
+[0;32mI (108881) MAIN: ==================================[0m
+
+[0;32mI (113881) MAIN: [0m
+========== Loop #20 ==========
+[0;32mI (113901) SHT31: 🌡️ 29.4°C  💧 79.5%[0m
+[0;32mI (113901) MAIN: Temp: 29.4°C | Hum: 79.5%[0m
+[0;32mI (113931) LCD:    Display: 29.4C | 79.5%[0m
+[0;33mW (113931) MAIN: WiFi disconnected[0m
+[0;32mI (113931) MAIN: Next in 5s[0m
+[0;32mI (113931) MAIN: ==================================[0m
+
+[0;32mI (118931) MAIN: [0m
+========== Loop #21 ==========
+[0;32mI (118951) SHT31: 🌡️ 29.8°C  💧 79.4%[0m
+[0;32mI (118951) MAIN: Temp: 29.8°C | Hum: 79.4%[0m
+[0;32mI (118981) LCD:    Display: 29.8C | 79.4%[0m
+[0;33mW (118981) MAIN: WiFi disconnected[0m
+[0;32mI (118981) MAIN: Next in 5s[0m
+[0;32mI (118981) MAIN: ==================================[0m
+
+[0;32mI (123981) MAIN: [0m
+========== Loop #22 ==========
+[0;32mI (124001) SHT31: 🌡️ 29.9°C  💧 80.4%[0m
+[0;32mI (124001) MAIN: Temp: 29.9°C | Hum: 80.4%[0m
+[0;32mI (124031) LCD:    Display: 29.9C | 80.4%[0m
+[0;33mW (124031) MAIN: WiFi disconnected[0m
+[0;32mI (124031) MAIN: Next in 5s[0m
+[0;32mI (124031) MAIN: ==================================[0m
+
+[0;32mI (129031) MAIN: [0m
+========== Loop #23 ==========
+[0;32mI (129051) SHT31: 🌡️ 30.0°C  💧 81.9%[0m
+[0;32mI (129051) MAIN: Temp: 30.0°C | Hum: 81.9%[0m
+[0;32mI (129081) LCD:    Display: 30.0C | 81.9%[0m
+[0;33mW (129081) MAIN: WiFi disconnected[0m
+[0;32mI (129081) MAIN: Next in 5s[0m
+[0;32mI (129081) MAIN: ==================================[0m
+
+[0;32mI (134081) MAIN: [0m
+========== Loop #24 ==========
+[0;32mI (134101) SHT31: 🌡️ 29.9°C  💧 81.0%[0m
+[0;32mI (134101) MAIN: Temp: 29.9°C | Hum: 81.0%[0m
+[0;32mI (134131) LCD:    Display: 29.9C | 81.0%[0m
+[0;33mW (134131) MAIN: WiFi disconnected[0m
+[0;32mI (134131) MAIN: Next in 5s[0m
+[0;32mI (134131) MAIN: ==================================[0m
+
+[0;32mI (139131) MAIN: [0m
+========== Loop #25 ==========
+[0;32mI (139151) SHT31: 🌡️ 29.3°C  💧 78.6%[0m
+[0;32mI (139151) MAIN: Temp: 29.3°C | Hum: 78.6%[0m
+[0;32mI (139181) LCD:    Display: 29.3C | 78.6%[0m
+[0;33mW (139181) MAIN: WiFi disconnected[0m
+[0;32mI (139181) MAIN: Next in 5s[0m
+[0;32mI (139181) MAIN: ==================================[0m
+
+[0;32mI (144181) MAIN: [0m
+========== Loop #26 ==========
+[0;32mI (144201) SHT31: 🌡️ 29.0°C  💧 75.3%[0m
+[0;32mI (144201) MAIN: Temp: 29.0°C | Hum: 75.3%[0m
+[0;32mI (144231) LCD:    Display: 29.0C | 75.3%[0m
+[0;33mW (144231) MAIN: WiFi disconnected[0m
+[0;32mI (144231) MAIN: Next in 5s[0m
+[0;32mI (144231) MAIN: ===============

@@ -1,0 +1,2 @@
+source C:/ESP32_COAP/ESP32_CLIENT/ESP32_DATALOGGER/build/bootloader/gdbinit/symbols
+source C:/ESP32_COAP/ESP32_CLIENT/ESP32_DATALOGGER/build/bootloader/gdbinit/connect

@@ -1,0 +1,27 @@
+menu "ESP32 DataLogger Configuration"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "YourWiFiSSID"
+        help
+            WiFi network name to connect.
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default "YourWiFiPassword"
+        help
+            WiFi password (WPA/WPA2).
+
+    config COAP_SERVER_IP
+        string "CoAP Server IP"
+        default "192.168.100.162"
+        help
+            IP address of the CoAP server.
+
+    config COAP_SERVER_PORT
+        int "CoAP Server Port"
+        default 5683
+        help
+            Port of the CoAP server.
+
+endmenu
